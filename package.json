@@ -1,0 +1,28 @@
+{
+  "name": "guqin-crack-aging-sim",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "古琴断纹与漆面老化推演系统 (WebGL2 + TypeScript + IndexedDB)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "tsx --test tests/simulation.test.ts",
+    "test:e2e": "vite preview --port 4317 --strictPort & sleep 3 && tsx e2e/e2e.ts"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "puppeteer-core": "^26.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "~5.6.3",
+    "vite": "^5.4.11"
+  }
+}
